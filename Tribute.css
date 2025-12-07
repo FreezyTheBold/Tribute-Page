@@ -1,0 +1,59 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #F5F5F5;
+    color: #333333;
+    text-align: center;   
+    font-family: "Happy Monkey", system-ui;
+    font-weight: 400;
+    font-style: normal; 
+
+}
+
+
+figure {
+   background-color: white;
+   text-align: center;
+   margin: 20px 0;
+    
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: block;
+    
+}
+
+section {
+    width: 80%;
+    margin: 10px auto;
+   
+    
+}
+
+ul {
+    text-align: left;
+    margin: 20px;
+
+}
+
+li {
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+blockquote {
+    font-style: italic;
+    margin: 10px auto;
+
+}
